@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solitaire Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Solitaire Game</h1>
+<div id="scoreboard">
+  <span>Time: <span id="timer">0:00</span></span>
+  <span>Score: <span id="score">0</span></span>
+  <button id="new-game">New Game</button>
+  <button id="undo">Undo</button>
+  <button id="hint">Hint</button>
+</div>
+  <div id="game">
+    <div class="top-row">
+      <div id="stock" class="pile stock"></div>
+      <div id="waste" class="pile waste"></div>
+      <div class="foundations">
+        <div id="foundation-hearts" class="pile foundation"></div>
+        <div id="foundation-diamonds" class="pile foundation"></div>
+        <div id="foundation-clubs" class="pile foundation"></div>
+        <div id="foundation-spades" class="pile foundation"></div>
+      </div>
+    </div>
+
+    <div id="tableau" class="tableau"></div>
+  </div>
+  
+
+
+
+<div id="win-overlay" class="hidden">
+  <div class="win-content">
+    <h1>🎉 Congratulations! 🎉</h1>
+    <p>Your Score: <span id="final-score">0</span></p>
+    <p>Time: <span id="final-time">0:00</span></p>
+    <button id="play-again">Play Again</button>
+  </div>
+</div>
+
+
+
+  
+  <div id="win-message" style="display:none; color: yellow; font-size: 24px; margin-top: 10px;">🎉 You Win! 🎉</div>
+
+  <script src="scriot.js"></script>
+</body>
+</html>
